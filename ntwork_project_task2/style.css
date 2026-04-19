@@ -1,0 +1,246 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    background-color: white;
+    font-family: 'celandine';
+    margin: 0;
+    padding: 20px;
+}
+
+.tab-title {
+    color: red;
+    font-size: 16px;
+    margin-left: 20px;
+    font-weight: bold;
+}
+
+/* Overlay welcome title on image */
+.welcome-image {
+    position: relative;
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.welcome-image img {
+    width: 100%;
+    max-width: 2000px;
+    height: auto;
+    display: block;
+}
+
+.welcome-title {
+    position: absolute;
+    top: 35%;
+    left: 30%;
+    transform: translate(-50%, -50%);
+    color: blue;
+    font-size: 70px;
+    font-weight: bold;
+    text-shadow: 2px 2px 4px rgb(89, 91, 136); /* Optional for contrast */
+}
+.welcome-title2 {
+    position: absolute;
+    top: 45%;
+    left: 33%;
+    transform: translate(-50%, -50%);
+    color: blue;
+    font-size: 70px;
+    font-weight: bold;
+    text-shadow: 2px 2px 4px rgb(89, 91, 136);/* Optional for contrast */
+}
+
+.title {
+    font-size: 28px;
+    text-align: center;
+    margin-left: 80px;
+    background-color: #f9f9f9;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    margin-bottom: 40px;
+    font-weight: bold;
+}
+
+.member {
+    display: flex;
+    align-items: center;
+    margin-bottom: 50px;
+    margin-left: 80px;
+    background-color: #f9f9f9;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.member img {
+    width: 100px;
+    height: auto;
+    margin-right: 40px;
+}
+
+.details {
+    display: flex;
+    gap: 100px;
+    font-size: 20px;
+    font-weight: bold;
+}
+.switching-section {
+    margin: 60px 80px;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #222;
+    background-color: #f9f9f9;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.switching-image {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.switching-image img {
+    width: 100%;
+    max-width: 700px;
+    border-radius: 12px;
+}
+
+.switching-content {
+    font-size: 18px;
+}
+
+.switching-content .highlight {
+    color: #d35400;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.switching-content ul {
+    margin-top: 10px;
+    padding-left: 20px;
+}
+
+.resource-buttons {
+    text-align: center;
+    margin-top: 60px;
+    padding-bottom: 40px;
+}
+
+.btn-link {
+    display: inline-block;
+    background-color: #19436f;
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+    padding: 12px 24px;
+    margin: 10px;
+    border-radius: 8px;
+    transition: background-color 0.3s ease;
+    font-family: Arial, sans-serif;
+}
+.btn-link2 {
+    display: inline-block;
+    left: 40%;
+    background-color: #19436f;
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+    padding: 12px 24px;
+    margin: 10px;
+    border-radius: 8px;
+    transition: background-color 0.3s ease;
+    font-family: Arial, sans-serif;
+}
+
+.btn-link:hover {
+    background-color: #184677;
+}
+
+.body2 {
+    background-color: #f0f8ff;
+    font-family: Arial, sans-serif;
+    padding: 40px;
+    margin: 0;
+}
+
+.supporting-container {
+    background-color: white;
+    border-radius: 12px;
+    padding: 30px;
+    max-width: 600px;
+    margin: auto;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.supporting-container h1 {
+    color: #19436f;
+    margin-bottom: 20px;
+}
+
+.supporting-container p {
+    color: #333;
+    margin-bottom: 30px;
+}
+
+.supporting-container input[type="text"] {
+    width: 80%;
+    padding: 10px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+.radio-group {
+    margin-bottom: 20px;
+    font-size: 16px;
+}
+
+.submit-btn {
+    background-color: #19436f;
+    color: white;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.submit-btn:hover {
+    background-color: #184677;
+}
+.header-row {
+    font-weight: bold;
+    font-size: 22px;
+    background-color: #e3e3e3;
+    padding: 20px;
+    display: flex;
+    gap: 100px;
+    margin-left: 80px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.photo-header, .info-header, .skills-header, .projects-header {
+    width: 100px;
+}
+
+.name-id .id {
+    font-weight: normal;
+    font-size: 18px;
+    color: #555;
+}
+
+.details {
+    display: flex;
+    gap: 100px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.task ul {
+    padding-left: 20px;
+    list-style: disc;
+}

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>المواد الداعمة </title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="body2">
+    <div class="supporting-container"dir="rtl">
+        <h1>اطلب المواد الداعمة </h1>
+        <p>ادخل اسم الصورة او الفيديو الذي تريده   ونحن سنجده!</p>
+
+        <form method="GET" action="request_handler">
+            <label for="material">ادخل اسم الملف</label>
+            <input type="text" id="material" name="material" placeholder="e.g., circuit switching example" required>
+
+            <div class="radio-group">
+                <label><input type="radio" name="type" value="image" checked> صورة</label>
+                <label><input type="radio" name="type" value="video"> فيديو</label>
+            </div>
+
+            <button type="submit" class="submit-btn">اضغط</button>
+        </form>
+    </div>
+</body>
+</html>
